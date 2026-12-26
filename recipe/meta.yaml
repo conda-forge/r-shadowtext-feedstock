@@ -3,7 +3,7 @@
 
 package:
   name: r-shadowtext
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4ff7ff57ee658918beee83eeec21a5043292e4dcff3d8f0e5e51bd20af2f2610
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
